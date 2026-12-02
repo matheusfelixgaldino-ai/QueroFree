@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "lib": ["ES2022", "DOM"], "types": ["node"], "noEmit": true, "composite": false },
+  "include": ["server", "src/shared", "src/services", "src/utils", "src/types", "src/data"]
+}
